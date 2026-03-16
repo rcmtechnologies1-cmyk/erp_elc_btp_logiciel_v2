@@ -1,0 +1,42 @@
+# Docker ignore - fichiers à exclure de l'image
+
+# Git
+.git
+.gitignore
+
+# Node modules
+node_modules
+npm-debug.log
+
+# Documentation (nettoyée mais au cas où)
+*.md
+!README.md
+
+# Environnements et variables d'environnement
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests
+*.test.*
+*.spec.*
+__tests__
+tests
+
+# Build artefacts anciens
+dist-old
+build-old
+
+# Fichiers de développement
+*.log
+coverage

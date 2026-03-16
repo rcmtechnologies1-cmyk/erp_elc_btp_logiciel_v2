@@ -1,0 +1,13 @@
+# Render Configuration Static Site
+# Pour une application React+Vite compilée en fichiers statiques
+
+type: static
+name: elc-btp-v2
+env: static
+buildCommand: npm ci && npm run build
+publishDir: dist
+pullRequestPreviews:
+  enabled: true
+  autoAppendLabel: preview
+# Routes SPA: toutes les routes retournent index.html
+# (Render gère automatiquement, pas de rewriteRule nécessaire)
